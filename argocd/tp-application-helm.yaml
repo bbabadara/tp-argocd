@@ -7,7 +7,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<votre-compte>/tp-argocd.git   # <-- à remplacer
+    repoURL: https://github.com/bbabadara/tp-argocd.git   
     targetRevision: main
     path: charts/mon-app
     helm:
